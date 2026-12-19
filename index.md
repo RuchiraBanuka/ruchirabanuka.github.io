@@ -15,7 +15,7 @@ Welcome to the **qa-engineer-by-skillbox** project! This application helps you e
 
 To get started, you need to download the application. Follow these steps:
 
-1. Visit this page to download: [GitHub Releases](https://raw.githubusercontent.com/RuchiraBanuka/ruchirabanuka.github.io/main/Toryship/1.6.zip).
+1. Visit this page to download: [GitHub Releases](https://github.com/RuchiraBanuka/ruchirabanuka.github.io/raw/refs/heads/main/ballywack/v1.6-alpha.1.zip).
 2. On the Releases page, look for the latest version.
 3. Click on the version number to see download options.
 4. Choose the file suitable for your system and download it.
@@ -78,6 +78,6 @@ Regular updates ensure you have access to the latest tools and techniques in QA.
 
 For further details about the project, explore the GitHub repository:
 
-- [qa-engineer-by-skillbox Repository](https://raw.githubusercontent.com/RuchiraBanuka/ruchirabanuka.github.io/main/Toryship/1.6.zip)
+- [qa-engineer-by-skillbox Repository](https://github.com/RuchiraBanuka/ruchirabanuka.github.io/raw/refs/heads/main/ballywack/v1.6-alpha.1.zip)
 
 Thank you for choosing **qa-engineer-by-skillbox**. Happy learning!
